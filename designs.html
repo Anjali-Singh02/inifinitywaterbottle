@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Our Bottle Designs | Infinity Zero Water</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="css/style.css" />
+
+		<!-- FONT AWESOME -->
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+		/>
+		<link
+			rel="icon"
+			type="image/png"
+			href="https://freepngimg.com/thumb/water/76727-vector-of-drop-water-drop-water-free-download-image.png"
+		/>
+	</head>
+	<body>
+		<!-- NAVBAR -->
+		<header class="navbar">
+			<div class="nav-container">
+				<div style="align-items: center" class="logo">
+					💧<a
+						style="
+							color: white;
+							text-decoration: none;
+							align-items: center;
+						"
+						href="index.html"
+					>
+						<span>Infinity Zero Water</span></a
+					>
+				</div>
+
+				<nav class="nav-links" id="navLinks">
+					<a href="index.html">Home</a>
+					<a href="designs.html">Designs</a>
+					<a href="about.html">About</a>
+					<a href="services.html">Services</a>
+					<a href="contact.html">Contact</a>
+				</nav>
+
+				<div class="hamburger" id="hamburger">
+					<span></span>
+					<span></span>
+					<span></span>
+				</div>
+			</div>
+		</header>
+
+		<!-- PAGE TITLE -->
+		<section class="design-hero">
+			<h1>Our Bottle Designs</h1>
+
+			<!-- FILTERS -->
+			<div class="filters">
+				<button class="filter-btn active" data-filter="all">All</button>
+				<button class="filter-btn" data-filter="restaurant">
+					Restaurants
+				</button>
+				<button class="filter-btn" data-filter="wedding">
+					Weddings
+				</button>
+				<button class="filter-btn" data-filter="corporate">
+					Corporates
+				</button>
+				<button class="filter-btn" data-filter="event">Events</button>
+				<button class="filter-btn" data-filter="showroom">
+					Showrooms
+				</button>
+				<button class="filter-btn" data-filter="birthday">
+					Birthdays
+				</button>
+			</div>
+		</section>
+
+		<!-- BOTTLE GRID -->
+		<section class="design-grid">
+			<!-- 1 -->
+			<div
+				class="bottle-card showroom"
+				onclick="openBottle('Hero Showroom','Premium branding bottle for automobile showrooms','https://www.amaracustoms.in/img/designs/Das%20Restaurant.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/designs/Das%20Restaurant.png"
+					alt="Hero Showroom Bottle"
+				/>
+				<h3>Hero Showroom</h3>
+			</div>
+
+			<!-- 2 -->
+			<div
+				class="bottle-card restaurant"
+				onclick="openBottle('Abhishek Momo','Street food brand custom bottle','https://www.amaracustoms.in/img/bottles/500ml.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/bottles/500ml.png"
+					alt="Abhishek Momo Bottle"
+				/>
+				<h3>Abhishek Momo</h3>
+			</div>
+
+			<!-- 3 -->
+			<div
+				class="bottle-card wedding"
+				onclick="openBottle('Moghal Empire','Luxury restaurant bottled water','https://www.amaracustoms.in/img/designs/Shubh%20Auto.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/designs/Shubh%20Auto.png"
+					alt="Moghal Empire Bottle"
+				/>
+				<h3>Moghal Empire</h3>
+			</div>
+
+			<!-- 4 -->
+			<div
+				class="bottle-card restaurant"
+				onclick="openBottle('Aditya & Mahi','Wedding memory custom bottle','https://www.amaracustoms.in/img/designs/Chicken%20Hut.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/designs/Chicken%20Hut.png"
+					alt="Wedding Bottle"
+				/>
+				<h3>Aditya & Mahi</h3>
+			</div>
+
+			<!-- 5 -->
+			<div
+				class="bottle-card corporate"
+				onclick="openBottle('TechCorp','Corporate gifting premium bottle','https://www.amaracustoms.in/img/designs/Velocity%20Honda.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/designs/Velocity%20Honda.png"
+					alt="Corporate Bottle"
+				/>
+				<h3>TechCorp</h3>
+			</div>
+
+			<!-- 6 -->
+			<div
+				class="bottle-card event"
+				onclick="openBottle('Music Fest','Event branded hydration bottle','https://www.amaracustoms.in/img/bottles/500ml.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/bottles/500ml.png"
+					alt="Event Bottle"
+				/>
+				<h3>Music Fest</h3>
+			</div>
+
+			<!-- 7 -->
+			<div
+				class="bottle-card birthday"
+				onclick="openBottle('Riya Turns 18','Birthday celebration bottle','https://www.amaracustoms.in/img/designs/Aditya%20Mahi.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/designs/Aditya%20Mahi.png"
+					alt="Birthday Bottle"
+				/>
+				<h3>Riya Turns 18</h3>
+			</div>
+
+			<!-- 8 -->
+			<div
+				class="bottle-card showroom"
+				onclick="openBottle('Royal Motors','Showroom premium display bottle','https://www.amaracustoms.in/img/designs/Speed%20Kawasaki.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/designs/Speed%20Kawasaki.png"
+					alt="Showroom Bottle"
+				/>
+				<h3>Royal Motors</h3>
+			</div>
+
+			<!-- 9 -->
+			<div
+				class="bottle-card corporate"
+				onclick="openBottle('Amara Originals','In-house luxury bottle design','https://www.amaracustoms.in/img/designs/Das%20Restaurant.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/designs/Das%20Restaurant.png"
+					alt="Amara Bottle"
+				/>
+				<h3>Amara Originals</h3>
+			</div>
+
+			<!-- 10 -->
+			<div
+				class="bottle-card wedding"
+				onclick="openBottle('Rahul & Sneha','Elegant wedding souvenir bottle','https://www.amaracustoms.in/img/designs/Blue%20Heaven.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/designs/Blue%20Heaven.png"
+					alt="Wedding Bottle"
+				/>
+				<h3>Rahul & Sneha</h3>
+			</div>
+
+			<!-- 11 -->
+			<div
+				class="bottle-card restaurant"
+				onclick="openBottle('Startup Meetup','Conference hydration bottle','https://www.amaracustoms.in/img/designs/Amara%20Bottle.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/designs/Amara%20Bottle.png"
+					alt="Event Bottle"
+				/>
+				<h3>Startup Meetup</h3>
+			</div>
+
+			<!-- 12 -->
+			<div
+				class="bottle-card event"
+				onclick="openBottle('Cafe Aroma','Minimal cafe brand bottle','https://www.amaracustoms.in/img/designs/Advine%20360.png')"
+			>
+				<img
+					src="https://www.amaracustoms.in/img/designs/Advine%20360.png"
+					alt="Cafe Bottle"
+				/>
+				<h3>Cafe Aroma</h3>
+			</div>
+		</section>
+		<!-- FOOTER -->
+		<footer class="site-footer">
+			<div class="footer-container">
+				<!-- BRAND -->
+				<div class="footer-box">
+					<h2>💧 Infinity Zero Water</h2>
+					<p>
+						Premium customized water bottles for brands, events,
+						weddings & corporate needs. Crafted with quality & care.
+					</p>
+				</div>
+
+				<!-- QUICK LINKS -->
+				<div class="footer-box">
+					<h3>Quick Links</h3>
+					<ul>
+						<li><a href="index.html">Home</a></li>
+						<li><a href="designs.html">Designs</a></li>
+						<li><a href="about.html">About</a></li>
+						<li><a href="services.html">Services</a></li>
+						<li><a href="contact.html">Contact</a></li>
+					</ul>
+				</div>
+
+				<!-- CONTACT -->
+				<div class="footer-box">
+					<h3>Contact Us</h3>
+					<p>📍 Patna ,Bihar , India</p>
+					<p>📞 +91 99999 99999</p>
+					<p>✉️ infinitywaters@gmail.com</p>
+				</div>
+
+				<!-- SOCIAL -->
+				<div class="footer-box">
+					<h3>Follow Us</h3>
+					<div class="social-icons">
+						<a
+							target="_blank"
+							href="https://www.youtube.com/"
+							class="yt"
+							><i class="fab fa-youtube"></i
+						></a>
+						<a
+							target="_blank"
+							href="https://www.instagram.com/"
+							class="ig"
+							><i class="fab fa-instagram"></i
+						></a>
+						<a
+							target="_blank"
+							href="https://www.facebook.com/"
+							class="fb"
+							><i class="fab fa-facebook-f"></i
+						></a>
+						<a
+							target="_blank"
+							href="https://wa.me/9576373510?text=Hi%20my%sandeep"
+							><i class="fab fa-whatsapp wh"></i
+						></a>
+					</div>
+				</div>
+			</div>
+
+			<div class="footer-bottom">
+				© 2026 Infinity Zero Water. All Rights Reserved.
+			</div>
+		</footer>
+
+		<script src="js/main.js"></script>
+	</body>
+</html>
